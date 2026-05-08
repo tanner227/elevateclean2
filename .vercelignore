@@ -1,0 +1,16 @@
+.env
+.env.local
+.env.*
+.git
+.github
+.next
+node_modules
+tmp
+dist
+build
+artifacts
+*.log
+*.tsbuildinfo
+data/*.json
+data/**/*.json
+.codex-backups
